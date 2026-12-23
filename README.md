@@ -1,6 +1,6 @@
 Hi there! 👋
 
-I'm Pranjali Chauhan, a passionate Android developer currently pursuing a Diploma in Computer Engineering from Devi Mahalakshmi Polytechnic. I'm always eager to explore new technologies and build innovative mobile applications.
+I'm Pranjali Chauhan, a passionate Android developer currently pursuing a Diploma in Computer Engineering from Devi Mahalakshmi Polytechnic. I'm always eager to explore new  technologies and build innovative mobile applications.
 
 💡 I did my internship at *V2V Classes, where I’m worked on real-world Android applications using **Java, **Firebase, and **Material Design*.
 
