@@ -34,6 +34,7 @@ Hey! I'm Pranjali, a Computer Engineering student passionate about Android devel
 - 🏆 HackNovate finalist with RakshakX.
 - 🧠 Interested in DSA, AI-integrated applications and problem-solving.
 - 🌱 Exploring Kotlin and modern Android development.
+- 🤖 Integrated on-device AI capabilities into Android applications using TensorFlow Lite.
 
 **My philosophy:** Understand the problem. Build the solution. Keep improving.
 
@@ -49,6 +50,7 @@ class Pranjali {
     String language = "Java";
     String ui = "XML";
     String backend = "Firebase";
+    String ai = "TensorFlow Lite";
 
     String mindset =
         "Learn. Build. Improve.";
@@ -147,6 +149,11 @@ class Pranjali {
 ![XML](https://img.shields.io/badge/XML-E34F26?style=for-the-badge&logo=xml&logoColor=white)
 ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
 ![Material Design](https://img.shields.io/badge/Material_Design-757575?style=for-the-badge&logo=materialdesign&logoColor=white)
+
+### 🤖 AI & Machine Learning
+
+![TensorFlow Lite](https://img.shields.io/badge/TensorFlow_Lite-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-412991?style=for-the-badge)
 
 ### 🔥 Backend & Database
 
