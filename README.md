@@ -220,7 +220,6 @@ class Pranjali {
 | ✈️ **FlyYatra** | Travel application with passenger and admin modules | Java, XML, Firebase RTDB | Developed |
 | 🏙️ **CivicPulse** | Community issue reporting and civic problem tracking | Java, XML, Firebase, OSMDroid | In Development |
 | 🚗 **DriveSafe AI** | Road safety-focused AI application | Android, AI/ML | Project |
-| ✨ **GlowUp** | Android application project | Android | Project |
 | 🔍 **DRISHYTOX** | Technology-focused application project | Android | Project |
 
 </div>
